@@ -1,0 +1,5 @@
+Starting letter: ইংরেজি বড় হাতের অক্ষর (যেমন: S)
+
+Number of words per keyword: ১ থেকে ৩
+
+ফলাফল save.txt-এ যোগ হবে।
